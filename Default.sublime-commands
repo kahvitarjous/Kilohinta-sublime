@@ -1,0 +1,4 @@
+[
+    {"caption": "Kilohinta: Calculate Price Per Kilo", "command": "kilohinta_calculate"},
+    {"caption": "Kilohinta: Compare Selected Offers", "command": "kilohinta_compare"}
+]
